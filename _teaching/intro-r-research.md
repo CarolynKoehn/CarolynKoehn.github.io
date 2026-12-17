@@ -8,7 +8,7 @@ date: 2026-08-19
 location: "Boise, Idaho, USA"
 ---
 
-I served as instructor of record for the undergraduate/graduate class BIOL 497/597: Introduction R for Research in Fall 2026-Spring 2027. This course was based on [R tutorials I created as a TA](https://carolynkoehn.github.io/teaching/r-tutorials), with added topics and a final project for students to demonstrate their skills.
+I served as instructor of record for the undergraduate/graduate class BIOL 497/597: Introduction R for Research in Fall 2026-Spring 2027. This online, asynchronous course was based on [R tutorials I created as a TA](https://carolynkoehn.github.io/teaching/r-tutorials), with added topics and a final project for students to demonstrate their skills.
 
 Course Description
 ======
